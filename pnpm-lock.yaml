@@ -265,8 +265,8 @@ importers:
         specifier: 2.2.3
         version: 2.2.3
       jsonata:
-        specifier: 2.2.1
-        version: 2.2.1
+        specifier: 2.3.0
+        version: 2.3.0
       jsonc-weaver:
         specifier: 0.3.1
         version: 0.3.1
@@ -4205,8 +4205,8 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  jsonata@2.2.1:
-    resolution: {integrity: sha512-xd1uwUrKeIcJbsWhaoS3qAX4Ea8m0Mw0G5nlnAQvPT7TbZ5qaPdzBVTQia9KfyuyQm+nenfyjvzUDTRYHsC2sw==}
+  jsonata@2.3.0:
+    resolution: {integrity: sha512-M2oCpvM32+f70iXmunUmrkASEfSuLkcr/CIZ2VTUOw4+ONSD7Pm9ecw8rocRlX2f/ev/sGgPLjInCZFop7Lhng==}
     engines: {node: '>= 8'}
 
   jsonc-morph@0.3.6:
@@ -9654,7 +9654,7 @@ snapshots:
 
   json5@2.2.3: {}
 
-  jsonata@2.2.1: {}
+  jsonata@2.3.0: {}
 
   jsonc-morph@0.3.6: {}
 
